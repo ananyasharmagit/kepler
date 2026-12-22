@@ -1,6 +1,6 @@
 # KEPLER — Exoplanet Hunter & Habitability Analyzer
 
-> *"Finding worlds hidden in the light of distant stars."*
+> "Finding worlds hidden in the light of distant stars."
 
 **KEPLER** is an interactive, full-stack scientific platform for exploring confirmed exoplanets, analyzing genuine NASA Kepler telescope light curves for planetary transits, and evaluating potential planetary habitability with transparent scientific rigor.
 
